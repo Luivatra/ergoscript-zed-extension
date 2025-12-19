@@ -1,0 +1,15 @@
+id = "ergoscript"
+name = "ErgoScript"
+version = "0.1.0"
+schema_version = 1
+authors = ["ErgoScript Contributors"]
+description = "ErgoScript language support with syntax highlighting and LSP integration for Ergo blockchain smart contracts"
+repository = "https://github.com/ergoplatform/ergoscript-zed-extension"
+
+[grammars.ergoscript]
+repository = "https://github.com/Luivatra/tree-sitter-ergoscript"
+commit = "9f51bad5c939d21b07faf9cbb41f1dce238f8e51"
+
+[language_servers.ergoscript-lsp]
+name = "ErgoScript LSP"
+languages = ["ErgoScript"]
