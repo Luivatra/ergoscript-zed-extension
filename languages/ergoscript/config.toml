@@ -1,0 +1,21 @@
+name = "ErgoScript"
+grammar = "ergoscript"
+path_suffixes = ["es", "ergo", "ergoscript"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+tab_size = 2
+hard_tabs = false
+
+# Bracket pairs for auto-closing
+brackets = [
+  { start = "{", end = "}", close = true, newline = true },
+  { start = "[", end = "]", close = true, newline = true },
+  { start = "(", end = ")", close = true, newline = false },
+  { start = "\"", end = "\"", close = true, newline = false, not_in = ["string", "comment"] },
+]
+
+# Word characters for selection
+word_characters = ["_"]
+
+# Auto-pairs
+autoclose_before = ";:.,=}])> \n\t"
